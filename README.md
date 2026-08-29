@@ -1,6 +1,6 @@
 # stringutils
 
-A tiny collection of string helper functions, writen in Python.
+A tiny collection of string helper functions, written in Python.
 
 ## Functions
 
